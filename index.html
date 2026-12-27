@@ -98,7 +98,7 @@ section{padding:64px 0 8px}
 .card li{font-size:14.5px;color:#3a3a3c;padding:5px 0 5px 22px;position:relative}
 .card li::before{content:"✓";position:absolute;left:0;color:var(--indigo);font-weight:700}
 .card li b{color:var(--ink)}
-.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--indigo);background:var(--indigo-soft);
+.tagx{display:inline-block;font-size:12px;font-weight:600;color:var(--indigo);background:var(--indigo-soft);
 border-radius:999px;padding:2px 10px;margin-left:6px;vertical-align:2px}
 .tag.amber{color:var(--amber);background:var(--amber-bg)}
 
@@ -184,6 +184,11 @@ th,td{padding:14px 16px}
 .arch-arrow{width:auto;height:34px;transform:rotate(90deg)}
 .arch-box{padding:16px 14px}
 }
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--indigo);background:var(--indigo-soft);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.case h3{margin:0 0 8px}
+.case p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+.case .arrow{color:var(--indigo);font-weight:700}
+.case .gain{color:#1d1d1f;font-weight:700}
 </style>
 </head>
 <body>
@@ -193,6 +198,7 @@ th,td{padding:14px 16px}
 <a class="logo" href="#top"><span class="logo-mark">✦</span>定制开发</a>
 <nav class="nav-links">
 <a href="#who">你是哪种</a>
+<a href="#cases">例子</a>
 <a href="#cando">能做啥</a>
 <a href="#preview">落地项目</a>
 <a href="#delivery">交付</a>
@@ -283,7 +289,7 @@ th,td{padding:14px 16px}
 </ul>
 </div>
 <div class="card reveal">
-<h3><span class="dot"></span>想加 AI 的</h3>
+<h3><span class="dot"></span>想用上 AI 的</h3>
 <ul>
 <li><b>AI 生图 / 生视频</b>：模板化出图出片，一键同款</li>
 <li><b>智能对话</b>：客服问答、文案处理、内容生成</li>
@@ -297,6 +303,79 @@ th,td{padding:14px 16px}
 <li>现有流程太费人，想让程序替你干</li>
 <li>先聊聊：能解决我直说，不能也直说</li>
 </ul>
+</div>
+</div>
+</section>
+<!-- 场景例子 -->
+<section id="cases">
+<div class="sec-head reveal">
+<div class="eyebrow">Examples</div>
+<h2>比如这些事，都能交给我</h2>
+<p>下面是场景举例，不是限定赛道。你的麻烦跟哪张卡像，就从那张聊起；都不像，直接说你的需求。</p>
+</div>
+<div class="grid">
+<div class="card case reveal">
+<span class="tag">企业经营</span>
+<h3>业务全靠微信加 Excel</h3>
+<p>报价一个表、订单一个表、库存一个表，客户信息在业务员微信里，老板想知道这个月赚了多少，要问三个人等半天。</p>
+<p><span class="arrow">→</span> 一套业务系统：客户、报价、订单、库存、回款一个后台，数据看板一屏看完。</p>
+<p class="gain">老板随时看数，业务员离职客户不丢。</p>
+</div>
+<div class="card case reveal">
+<span class="tag">工厂设备</span>
+<h3>设备数据靠人抄</h3>
+<p>工人每天拿本子抄温度压力，月底再敲进 Excel，错了还查不出来。</p>
+<p><span class="arrow">→</span> 上位机自动采集，曲线和报表自己生成，异常自动报警。</p>
+<p class="gain">不用抄，不出错，月底不用加班汇总。</p>
+</div>
+<div class="card case reveal">
+<span class="tag">财务对账</span>
+<h3>Excel 对账对到半夜</h3>
+<p>几百行流水人工一条条核对，眼睛看花还怕漏。</p>
+<p><span class="arrow">→</span> 小工具一键对账，差异自动标红，报表自动出。</p>
+<p class="gain">半夜的活变十分钟。</p>
+</div>
+<div class="card case reveal">
+<span class="tag">电商零售</span>
+<h3>客户名单在微信里翻</h3>
+<p>谁买过什么、谁是老客户，全靠记性和翻聊天记录。</p>
+<p><span class="arrow">→</span> 客户管理系统，消费记录一搜就有，老客户自动提醒维护。</p>
+<p class="gain">老客户不流失，复购有人管。</p>
+</div>
+<div class="card case reveal">
+<span class="tag">仓储库存</span>
+<h3>库存靠记性</h3>
+<p>卖超了才发现没货，仓库里到底剩多少没人说得清。</p>
+<p><span class="arrow">→</span> 库存系统，出入库扫码记录，低库存自动提醒。</p>
+<p class="gain">不断货，不压货。</p>
+</div>
+<div class="card case reveal">
+<span class="tag">知识付费</span>
+<h3>想卖课没地方收钱</h3>
+<p>微信转账加手动发链接，学员多了根本管不过来。</p>
+<p><span class="arrow">→</span> 个人站加会员收费，付完自动开通，进度后台看。</p>
+<p class="gain">睡觉时也能卖课。</p>
+</div>
+<div class="card case reveal">
+<span class="tag">运营团队</span>
+<h3>每天重复发同样的消息</h3>
+<p>群发通知、催款、日报，天天手工发，天天怕忘。</p>
+<p><span class="arrow">→</span> 自动化脚本定时发、定时汇总，人只看结果。</p>
+<p class="gain">重复活交给程序。</p>
+</div>
+<div class="card case reveal">
+<span class="tag">本地服务</span>
+<h3>预约靠电话记本子</h3>
+<p>理发、维修、家政，预约写在本子上，撞单漏单常有。</p>
+<p><span class="arrow">→</span> 预约系统，客户自己选时间，后台排班一目了然。</p>
+<p class="gain">不撞单，不漏单。</p>
+</div>
+<div class="card case reveal">
+<span class="tag">内容创作</span>
+<h3>想用 AI 出图出视频</h3>
+<p>不会写提示词，抽卡抽到崩溃，风格还不统一。</p>
+<p><span class="arrow">→</span> 模板化 AI 工具，选模板一键同款，组图风格锁定。</p>
+<p class="gain">出图出片稳定又快。</p>
 </div>
 </div>
 </section>
